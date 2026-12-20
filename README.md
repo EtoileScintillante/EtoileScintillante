@@ -1,7 +1,7 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=6D8CF7C&size=20&center=&vCenter=true&width=1000&&lines=About+me)](https://git.io/typing-svg) 
 --
 - Name: Esma 
-- Age: 26
+- Age: 27
 - Location: The Netherlands 🇳🇱
 - Software engineer at a Dutch insuretech startup
 - Interests: Game development, AI/ML, Algorithmic trading 
