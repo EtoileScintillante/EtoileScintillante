@@ -15,7 +15,7 @@ At my job I work mostly with:
 
 When it comes to personal projects, I like to use:
 
-[![My Skills](https://skillicons.dev/icons?i=cpp,c,py,cs)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=cpp,c,py,cs,swift)](https://skillicons.dev)
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=6D8CF7C&size=20&center=&vCenter=true&width=1000&&lines=GitHub+stats)](https://git.io/typing-svg)
 --
